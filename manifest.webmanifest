@@ -1,0 +1,18 @@
+{
+  "name": "大学物理 B(二) · 183 题刷题器",
+  "short_name": "大物183刷题",
+  "description": "大学物理 B(二) 183 题带图自测题库，支持专项刷题、模拟考试与离线缓存。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3F5F8",
+  "theme_color": "#1B3B6F",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
